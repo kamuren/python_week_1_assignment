@@ -1,3 +1,4 @@
+# README
 
 ## Calculator Assignment
 
@@ -7,6 +8,7 @@ This is a simple calculator program written in Python as part of the Python Week
 
 - Takes two numbers as input from the user.
 - Supports four basic arithmetic operations: addition (`+`), subtraction (`-`), multiplication (`*`), and division (`/`).
+- Uses a Python dictionary to map operator symbols to their corresponding functions for cleaner and more efficient code.
 - Displays the result of the chosen operation.
 - Handles invalid operations with an appropriate message.
 
@@ -28,12 +30,14 @@ This is a simple calculator program written in Python as part of the Python Week
 Enter first number: 5
 Enter second number: 3
 Enter operation (+, -, *, /): *
-The result is: 15
+The result is: 15.0
 ```
 
 ### Notes
 
-- The program expects integer inputs for the numbers.
+- The program expects numeric (integer or float) inputs for the numbers.
 - Division by zero is not handled and will result in a runtime error.
+- The code uses a dictionary to map each operator symbol (`+`, `-`, `*`, `/`) to its corresponding function.
 
 ---
+Assignment
